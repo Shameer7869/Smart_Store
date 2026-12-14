@@ -1,0 +1,13 @@
+@'
+*.exe
+*.obj
+*.o
+*.pdb
+*.ilk
+*.log
+build/
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db
+'@ | Set-Content .gitignoredata.zip
